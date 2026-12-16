@@ -4,7 +4,7 @@
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'Ridgeline Documentation',
-  tagline: 'Customer documentation for Ridgeline, built as code',
+  tagline: 'Customer documentation for Ridgeline, produced by an AI-automated pipeline',
   favicon: 'img/favicon.svg',
 
   organizationName: 'orlee-gillis', // (1)
@@ -46,7 +46,7 @@ const config = {
       },
       footer: {
         style: 'dark',
-        copyright: 'Ridgeline is a fictional product. This site is a documentation portfolio artifact.',
+        copyright: 'Ridgeline is a fictional product. This site is a work example of an AI-automated documentation project.',
       },
       colorMode: { defaultMode: 'dark', respectPrefersColorScheme: true },
     }),

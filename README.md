@@ -1,8 +1,9 @@
 # ridgeline-docs
 
-A public portfolio artifact: customer documentation for **Ridgeline**, a fictional cloud security
-product, built end to end as a docs-as-code pipeline - legacy audit, AI-assisted drafting, CI
-quality gates, and a measured, evidence-based improvement of the AI skills that produce the docs.
+A public work example of an AI-automated documentation project: customer documentation for
+**Ridgeline**, a fictional cloud security product, built end to end as a docs-as-code pipeline -
+legacy audit, AI-assisted drafting, CI quality gates, and a measured, evidence-based improvement
+of the AI skills that produce the docs.
 Nothing described in the docs is a real product; the pipeline and the evidence around it are real.
 
 This README is a guided tour. Each section below links the real artifact and says what it proves -
