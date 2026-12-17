@@ -1,11 +1,23 @@
 ---
 title: What changed
-description: Case study of two pages audited and rewritten using structured Claude Skills
+description: An AI workflow case study. Two technical docs pages were audited and rewritten with structured Claude Skills, then protected by automated checks. It covers what the AI caught that a human missed, and where it still needs a person.
 ---
 
 ## AI-Assisted Audit & Rewrite
 
-Two pages from the Ridgeline portfolio were audited with structured Claude Skills, then rewritten based on findings. This case study shows what changed and why.
+**In one sentence:** a documentation workflow where AI audits and rewrites pages, automated checks keep the fixes in place, and a person decides what ships.
+
+### About this case study
+
+You do not need to know anything about Ridgeline to read this page. Ridgeline is a fictional cloud security product, invented for this portfolio so the work could be shown in public without using a real employer's content. The product details are not the point. The workflow is.
+
+- **The problem:** documentation written by hand, or drafted by AI without checks, drifts. It gets inconsistent terms, broken links and quiet factual errors. A human reviewer reading page by page misses many of them.
+- **What I built:** a repeatable process. Claude Skills (reusable, written instructions that make Claude check a page against fixed criteria) audit each page. The page is rewritten from the findings. Then automated gates run on every pull request, so the fixes cannot quietly regress.
+- **What I tested:** whether the structured AI audit finds problems a plain human review does not. On two pages, a writer's review found 10 and 12 problems. The Skills found 14 and 22. The overlap was 7 and 1, so the two methods find different things.
+- **What stays with a person:** the AI-assisted content review only comments on pull requests and never blocks a merge. Judgment calls on editorial problems stay with a human.
+- **Skills shown:** designing an AI-assisted review process, measuring AI against a human baseline, and building the controls around AI output (CI gates, advisory versus blocking checks).
+
+The sections below show the workflow, the biggest changes it produced, how the two methods compared, and the automated gates.
 
 ### How This Workflow Works
 
