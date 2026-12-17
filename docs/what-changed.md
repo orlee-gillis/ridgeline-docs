@@ -56,7 +56,7 @@ The overlap collapsed on the second page. Its problems were mostly invisible whe
 
 **Section order was confusing readers** (writer + skills both flagged). Both pages presented mechanism details before answering "what can I actually do?" The rewrite surfaces the "why" and "what" before the "how," so readers can decide whether the page is for them before diving into process.
 
-**Terminology that changed a claim** (skills caught this). One page said rows sort by "unused access rights" when they sort by unused _grants_. A grant is a container holding many rights, so the two produce different orderings. This is exactly the distinction the glossary exists to hold. The skills audit found this terminology slip; the writer-only audit did not.
+**Terminology that changed a claim** (skills caught this). One page said rows sort by "unused access rights" when they sort by unused *grants*. A grant is a container holding many rights, so the two produce different orderings. This is exactly the distinction the glossary exists to hold. The skills audit found this terminology slip; the writer-only audit did not.
 
 **Reference links that pointed nowhere** (skills-only flag). Five cross-page anchors resolved to headings that did not exist. All five are gone, replaced with live links or inline definitions. The skills audit caught these via automated link validation; the writer-only audit found only three of the five.
 
