@@ -23,7 +23,7 @@ The sections below show the workflow, the biggest changes it produced, how the t
 
 ![Documentation workflow: Legacy Pages → Audit → Improved Pages → AI Drafting → Gates → Skills Evaluation](/img/workflow-diagram.svg)
 
-**Stage 1: Audit** — Run structured skills to identify problems that human review might miss or catch differently.
+**Stage 1, Audit.** Structured skills find problems that a human review might miss or catch differently.
 
 1. **Audit** with structured skills (`ridgeline-doc-auditor`, `unused-access-expert`) — surface editorial and factual problems
 2. **Compare** findings to writer-only audit — identify which problem classes the skills catch
@@ -33,9 +33,22 @@ The sections below show the workflow, the biggest changes it produced, how the t
 
 ---
 
+### What the Two Passes Caught Differently
+
+**Stage 2, Compare.** Which kinds of problems the writer and the skills each caught, and where they differed.
+
+| Page                 | Writer found | Skills found | Overlap |
+| -------------------- | ------------ | ------------ | ------- |
+| Unused Access report | 10           | 14           | 7       |
+| About the Access tab | 12           | 22           | 1       |
+
+The overlap collapsed on the second page. Its problems were mostly invisible when reading: broken anchors, a column named two different things across two pages, a factual error introduced in trans[...]
+
+---
+
 ### The Biggest Changes
 
-**Stage 2: Rewrite** — Show which problems the audit identified and how the rewrite addressed them.
+**Stage 3, Rewrite.** The problems the audit found, and how the rewrite fixed them.
 
 **A safety guarantee that was missing from both pages** (caught by both writer + skills). Access rights the activity logs cannot audit are classified **Undetermined**, and the product treats them [...]
 
@@ -47,26 +60,15 @@ The sections below show the workflow, the biggest changes it produced, how the t
 
 **Reference links that pointed nowhere** (skills-only flag). Five cross-page anchors resolved to headings that did not exist. All five are gone, replaced with live links or inline definitions. The[...]
 
-### What the Two Passes Caught Differently
-
-**Stage 1: Compare** — Show which problem classes the writer and skills each caught, and where they diverged.
-
-| Page                 | Writer found | Skills found | Overlap |
-| -------------------- | ------------ | ------------ | ------- |
-| Unused Access report | 10           | 14           | 7       |
-| About the Access tab | 12           | 22           | 1       |
-
-The overlap collapsed on the second page. Its problems were mostly invisible when reading: broken anchors, a column named two different things across two pages, a factual error introduced in trans[...]
-
 ---
 
 ### CI Quality Gates
 
-**Stage 4: Gate** — Automate detection of countable problems so mechanical errors don't make it to production.
+**Stage 4, Gate.** Automated checks catch countable problems, so mechanical errors don't reach production.
 
 Every pull request runs through five blocking gates in `.github/workflows/docs-ci.yml`. Each gate catches a different class of problem:
 
-#### Docusaurus build** (npm script)
+#### Docusaurus build (npm script)
 
 - Command: `npm run build`
 - Parses all Markdown files in `docs/`
