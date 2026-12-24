@@ -9,6 +9,38 @@
   --ifm-code-font-size: 95%;
 }
 
+/* AI-native design system tokens (draft, v0.2, 2026-12-01).
+   Prefixed --rl- so they do not change the existing Docusaurus theme yet.
+   Spec: ai-workflow/design-system/ai-native-design-system.md in docs-as-code.
+   Contrast not yet checked. */
+:root {
+  --rl-bg: #0e1116;
+  --rl-surface: #161b22;
+  --rl-surface-muted: #11151b;
+  --rl-border: #30363d;
+  --rl-border-muted: #252b33;
+  --rl-text: #e6edf3;
+  --rl-text-2: #8b949e;
+  --rl-source: #58a6ff;
+  --rl-scored: #2dd4bf;
+  --rl-people: #a78bfa;
+  --rl-drafted: #f472b6;
+  --rl-approved: #3fb950;
+  --rl-warn: #fbbf24;
+  --rl-error: #f85149;
+  --rl-font-sans: 'Manrope', system-ui, sans-serif;
+  --rl-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --rl-radius: 8px;
+  --rl-ease: cubic-bezier(0.2, 0, 0, 1);
+  --rl-dur-fast: 150ms;
+  --rl-dur-state: 300ms;
+  --rl-dur-step: 600ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --rl-dur-fast: 0ms; --rl-dur-state: 0ms; --rl-dur-step: 0ms; }
+}
+
 [data-theme='dark'] {
   --ifm-color-primary: #7c6cff;
   --ifm-color-primary-dark: #5f4bff;
