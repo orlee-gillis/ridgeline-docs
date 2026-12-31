@@ -42,13 +42,10 @@ jobs:
         run: npm install
       - name: Build site
         run: npm run build
-      # TODO: Link checker needs proper .lychee.toml integration
-      # The GitHub action doesn't reliably read config file or handle --root-dir
-      # Temporarily disabled. Can check links locally with: lychee --config .lychee.toml build/ridgeline-docs/
-      # - uses: lycheeverse/lychee-action@v2
-      #   with:
-      #     args: --no-progress build/ridgeline-docs/
-      #     fail: true
+      - name: Check links with linkinator
+        run: |
+          npm install -g linkinator
+          linkinator build/ridgeline-docs/ --recurse --skip-pattern "^mailto:" --timeout 10
   markdown:
     name: Markdown structure
     runs-on: ubuntu-latest
