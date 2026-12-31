@@ -12,7 +12,7 @@ const config = {
 
   url: 'https://orlee-gillis.github.io', // (2)
   baseUrl: '/ridgeline-docs/',
-  trailingSlash: true,
+  trailingSlash: true, // Ensures all generated links include trailing slashes, fixes lychee link checker compatibility
 
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
