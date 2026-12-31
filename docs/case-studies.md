@@ -29,23 +29,6 @@ Each case study shows a real project from start to finish, with inputs, prompts,
 
 ---
 
-### [Multi-Type Validation Architecture](/case-studies/validation-architecture/)
-
-**Designing a system where features choose which documentation types they need.**
-
-- **Four validators:** API reference, MCP tools, LLM docs, user guides
-- **Staging system:** Drafts live in `ai-workflow/drafts/` until promoted to `docs/`
-- **Auto-tagging:** Validators tag drafts with CI gate requirements
-- **Decision record:** Why this architecture, what alternatives were rejected
-
-**What you'll learn:**
-- How to build composable validators instead of one-size-fits-all
-- The difference between authoring tools (pre-publication) and CI gates (post-publication)
-- How staging prevents accidental publication
-- When a feature doesn't need all documentation types
-
----
-
 ## Supporting Decisions
 
 Recorded in `ai-workflow/decisions/`:

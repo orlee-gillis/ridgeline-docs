@@ -22,7 +22,7 @@ Each validator:
 - Keeps drafts staged in `ai-workflow/drafts/` until promoted to `docs/`
 - Validates only the doc type's specific requirements
 
-**Learn more:** [Ridgeline validation system](/ridgeline/documentation-validation-system)
+**Learn more:** [Documentation validation system](/documentation-validation-system)
 
 ## 2. The Doc Writer Skill
 
@@ -98,4 +98,4 @@ Each skill is standalone and can be used independently or combined:
 5. **Decide and edit** – Record why you kept or changed AI output
 6. **Publish** – CI gates ensure consistency
 
-**Next:** See the [Ridgeline case study](/ridgeline/) for a complete worked example.
+**Next:** See the [UAX-2841 case study](/case-studies/uax-2841/) for a complete worked example.

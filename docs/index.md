@@ -24,15 +24,6 @@ An Unused Access feature documented end-to-end. Shows:
 
 **Learn:** How to catch confident hallucinations, resolve open questions in writing, and keep editorial decisions reviewable.
 
-### [Multi-Type Validation Architecture](/case-studies/validation-architecture/)
-
-Designing a system where each doc type gets its own validator, not a one-size-fits-all.
-
-- **Four validators:** API reference, MCP tools, LLM docs, user guides
-- **Decision records** on staging, tagging, and CI gates
-- **Why it matters:** Features choose only the doc types they need
-
----
 
 ## The Workflow
 
@@ -63,4 +54,3 @@ These case studies answer those questions with real examples, not theory. Every 
 
 - **[All Case Studies](/case-studies/)** – Complete list with links to decisions and evidence
 - **[AI Workflows & Skills](/projects/)** – The techniques, validators, and tools behind the cases
-- **[Ridgeline Product Docs](/ridgeline/)** – The published documentation this portfolio is built from
