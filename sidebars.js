@@ -11,9 +11,11 @@ const sidebars = {
       type: 'category',
       label: 'Case Studies',
       items: [
+        'case-studies',
         'case-studies/uax-2841',
       ],
     },
+    'projects',
     {
       type: 'category',
       label: 'Unused Access',

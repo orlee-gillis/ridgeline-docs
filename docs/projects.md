@@ -1,5 +1,6 @@
 ---
 title: AI Workflows & Projects
+slug: /projects/
 sidebar_position: 2
 description: Documentation validation skills, authoring tools, and the techniques used at each stage.
 ---

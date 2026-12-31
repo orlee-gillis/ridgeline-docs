@@ -1,5 +1,6 @@
 ---
 title: Case Studies
+slug: /case-studies/
 sidebar_position: 2
 description: AI-assisted documentation workflows with full evidence preserved at each stage.
 ---
