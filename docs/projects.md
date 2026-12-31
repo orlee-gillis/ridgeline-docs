@@ -23,7 +23,7 @@ Each validator:
 - Keeps drafts staged in `ai-workflow/drafts/` until promoted to `docs/`
 - Validates only the doc type's specific requirements
 
-**Learn more:** [Documentation validation system](/documentation-validation-system)
+**Learn more:** [Documentation validation system](/documentation-validation-system/)
 
 ## 2. The Doc Writer Skill
 
