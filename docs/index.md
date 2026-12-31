@@ -53,5 +53,5 @@ These case studies answer those questions with real examples, not theory. Every 
 
 ## Explore the full workflow
 
-- **[All Case Studies](/case-studies/)** – Complete list with links to decisions and evidence
-- **[AI Workflows & Skills](/projects/)** – The techniques, validators, and tools behind the cases
+- Coming soon: Full case studies library
+- Coming soon: AI Workflows & Skills gallery
