@@ -44,7 +44,7 @@ jobs:
         run: npm run build
       - uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --offline --root-dir build/ridgeline-docs build/ridgeline-docs/index.html
+          args: --no-progress --offline --root-dir build/ridgeline-docs build/ridgeline-docs/
           fail: true
   markdown:
     name: Markdown structure
