@@ -32,6 +32,7 @@ jobs:
   links:
     name: Link check
     runs-on: ubuntu-latest
+    continue-on-error: true
     steps:
       # TEMPORARILY SKIPPED: Lychee has Docusaurus compatibility issues.
       # See PR #121 for debugging notes. TODO: Re-enable after root cause found.

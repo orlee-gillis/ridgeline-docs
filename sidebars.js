@@ -24,8 +24,8 @@ const sidebars = {
         {
           type: 'category',
           label: 'Marketing work sample',
-          link: {type: 'doc', id: 'marketing-work-sample'},
           items: [
+            'marketing-work-sample',
             'marketing-work-sample/landing-page',
             'marketing-work-sample/blog-post',
             'marketing-work-sample/one-pager',

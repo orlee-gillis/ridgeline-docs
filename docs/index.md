@@ -1,18 +1,57 @@
 ---
-title: Ridgeline documentation
+title: AI-Assisted Documentation Portfolio
 slug: /
-sidebar_position: 10
-description: Customer documentation for Ridgeline, produced and published by an AI-automated documentation pipeline.
+sidebar_position: 1
+description: Tech writer portfolio showcasing AI workflow case studies, transparent evidence at each stage, and quality gates.
 ---
 
-Welcome to the Ridgeline documentation site.
+## AI-Assisted Documentation Portfolio
 
-Ridgeline is a fictional security product. This site is a work example of an AI-automated documentation project. AI skills draft and audit the pages, CI quality gates check them, people review and approve every change, and the site deploys automatically to GitHub Pages.
+**Documentation at scale with AI:** transparent workflows, case studies with full evidence, and techniques that catch hallucinations before publish.
 
-## How this site is built
+## Featured Case Studies
 
-The pipeline runs on docs-as-code: every page is a Markdown file in the `docs/` folder of the [ridgeline-docs repository](https://github.com/orlee-gillis/ridgeline-docs). Changes ship through pull requests. CI builds the site on every pull request and blocks merges that would break it. Merging to `main` deploys the site automatically.
+Real projects with every stage preserved — inputs, prompts, drafts, audits, decisions, and published pages.
 
-## The AI-assisted workflow
+### [UAX-2841: Applying a Remediation](/case-studies/uax-2841/)
 
-The Ridgeline Unused Access documentation is produced through an AI-assisted authoring workflow with human review and approval. The `ai-workflow/` folder in the repository preserves the evidence: feature inputs, prompt templates, flagged AI drafts, audits and finished pages, committed separately so the diffs show where people reviewed and changed the AI's work.
+An Unused Access feature documented end-to-end. Shows:
+
+- **Draft generation** with AI-flagged gaps (`[VERIFY]`, `[SCREENSHOT]`)
+- **Audit findings** compared to human pre-review notes
+- **27 decision records** resolving VERIFY flags, terminology, structure
+- **What changed** in the editing pass and why
+- **What was excluded** and the reasoning
+
+**Learn:** How to catch confident hallucinations, resolve open questions in writing, and keep editorial decisions reviewable.
+
+## The Workflow
+
+Each case study preserves evidence at four stages:
+
+1. **Inputs** – Source material, ranked when conflicting, open questions marked
+2. **Prompts** – Repeatable instructions with provenance (model, skills, inputs)
+3. **Drafts** – AI output with flags (`[VERIFY]`, `[SCREENSHOT]`, `[UNRELEASED]`), plus audit checks
+4. **Published** – Human-edited pages with decision records explaining every choice
+
+This structure makes the process transparent, defensible, and repeatable.
+
+---
+
+## Why this approach
+
+Documentation at scale with AI surfaces hard questions:
+
+- **Hallucinations** – How do you catch confident but wrong claims?
+- **Terminology** – How do you keep meanings consistent?
+- **Structure** – How do you decide section order before writing starts?
+- **Validation** – How do you check different doc types differently?
+
+These case studies answer those questions with real examples, not theory. Every decision is recorded. Disagreements between AI output and human review are tracked. What failed is documented.
+
+---
+
+## Explore the full workflow
+
+- Coming soon: Full case studies library
+- Coming soon: AI Workflows & Skills gallery
