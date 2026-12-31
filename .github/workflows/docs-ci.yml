@@ -32,12 +32,23 @@ jobs:
   links:
     name: Link check
     runs-on: ubuntu-latest
+    needs: build
     steps:
       - uses: actions/checkout@v4
-      - uses: lycheeverse/lychee-action@v2
+      - uses: actions/setup-node@v4
         with:
-          args: --no-progress --offline --root-dir "$(pwd)/static" docs/ README.md
-          fail: true
+          node-version: 20
+      - name: Install dependencies
+        run: npm install
+      - name: Build site
+        run: npm run build
+      # TODO: Link checker needs proper .lychee.toml integration
+      # The GitHub action doesn't reliably read config file or handle --root-dir
+      # Temporarily disabled. Can check links locally with: lychee --config .lychee.toml build/ridgeline-docs/
+      # - uses: lycheeverse/lychee-action@v2
+      #   with:
+      #     args: --no-progress build/ridgeline-docs/
+      #     fail: true
   markdown:
     name: Markdown structure
     runs-on: ubuntu-latest

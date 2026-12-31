@@ -1,0 +1,21 @@
+# Lychee link checker configuration
+# Checks the built Docusaurus site with proper root directory for link resolution
+
+[default]
+# Root directory for resolving root-relative links
+root = "build/ridgeline-docs"
+
+# Check offline (filesystem) instead of making HTTP requests
+offline = true
+
+# Request timeout in seconds
+timeout = 10
+
+# Exclude patterns (regex)
+exclude = [
+  "^mailto:",           # Skip email links
+  "^https?://localhost" # Skip localhost links
+]
+
+# Skip checking certain file types
+skip_fragments = false
