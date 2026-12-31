@@ -10,8 +10,8 @@ const sidebars = {
     {
       type: 'category',
       label: 'Case Studies',
-      link: {type: 'doc', id: 'case-studies'},
       items: [
+        'case-studies',
         'case-studies/uax-2841',
       ],
     },
