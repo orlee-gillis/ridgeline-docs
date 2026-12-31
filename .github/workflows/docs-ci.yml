@@ -42,9 +42,11 @@ jobs:
         run: npm install
       - name: Build site
         run: npm run build
+      - name: Debug - Check build directory
+        run: ls -la build/ && echo "---" && ls -la build/ridgeline-docs/ 2>/dev/null || echo "build/ridgeline-docs not found"
       - uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --offline --root-dir build/ridgeline-docs build/ridgeline-docs/
+          args: --no-progress --offline docs/ README.md
           fail: true
   markdown:
     name: Markdown structure
