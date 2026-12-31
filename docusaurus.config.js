@@ -12,6 +12,7 @@ const config = {
 
   url: 'https://orlee-gillis.github.io', // (2)
   baseUrl: '/ridgeline-docs/',
+  trailingSlash: true,
 
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
