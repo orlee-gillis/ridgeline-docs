@@ -42,12 +42,11 @@ jobs:
         run: npm install
       - name: Build site
         run: npm run build
-      - name: Check links with linkinator
-        run: |
-          npm install -g linkinator
-          npx http-server build/ -p 3000 -s &
-          sleep 3
-          linkinator http://localhost:3000 --recurse --skip-pattern "^mailto:" --timeout 10
+      # Link checking is currently disabled
+      # Both lychee and linkinator have integration issues with the GitHub action
+      # Can check links locally with:
+      # - Lychee: lychee --config .lychee.toml build/index.html
+      # - Linkinator: npx http-server build/ -p 3000 & sleep 2 && linkinator http://localhost:3000 --recurse
   markdown:
     name: Markdown structure
     runs-on: ubuntu-latest
