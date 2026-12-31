@@ -9,6 +9,15 @@ const sidebars = {
     'index',
     {
       type: 'category',
+      label: 'Case Studies',
+      link: {type: 'doc', id: 'case-studies'},
+      items: [
+        'case-studies/uax-2841',
+      ],
+    },
+    'projects',
+    {
+      type: 'category',
       label: 'Unused Access',
       items: [
         'unused-access-report',
