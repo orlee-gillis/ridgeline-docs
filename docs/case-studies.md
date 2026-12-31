@@ -4,7 +4,7 @@ sidebar_position: 2
 description: AI-assisted documentation workflows with full evidence preserved at each stage.
 ---
 
-# Case Studies
+## Case Studies
 
 Each case study shows a real project from start to finish, with inputs, prompts, drafts, audits, decisions, and published pages preserved in the repository.
 
@@ -22,6 +22,7 @@ Each case study shows a real project from start to finish, with inputs, prompts,
 - **Evidence:** decision records, before/after audits, review notes, published pages
 
 **What you'll learn:**
+
 - How to flag gaps (`[VERIFY]`, `[SCREENSHOT]`) instead of letting the model fill them
 - Which AI output is confident hallucination vs. genuine model timidity
 - How to resolve open questions through writing, not guessing

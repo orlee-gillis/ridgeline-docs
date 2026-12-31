@@ -4,7 +4,7 @@ sidebar_position: 2
 description: Documentation validation skills, authoring tools, and the techniques used at each stage.
 ---
 
-# AI Workflows & Projects
+## AI Workflows & Projects
 
 This portfolio demonstrates four complementary approaches to AI-assisted documentation:
 
@@ -18,6 +18,7 @@ This portfolio demonstrates four complementary approaches to AI-assisted documen
 - **User Guide Validator** – Validates task-based guides and how-tos
 
 Each validator:
+
 - Auto-tags drafts with template frontmatter for CI gates
 - Keeps drafts staged in `ai-workflow/drafts/` until promoted to `docs/`
 - Validates only the doc type's specific requirements
@@ -59,7 +60,7 @@ Domain expertise validators for specialized content:
 
 ## The Complete Pipeline
 
-```
+```plaintext
 PRD/Source → Inputs stage (gather ranked sources, questions)
            ↓
        Prompts (write repeatable, reviewable instructions)
